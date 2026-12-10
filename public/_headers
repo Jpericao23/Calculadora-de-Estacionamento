@@ -1,0 +1,3 @@
+/*
+  ! X-Frame-Options
+  Content-Security-Policy: frame-ancestors 'self' https://orbita.jfcp.netlify.app https://aistudio.google.com https://makersuite.google.com;

@@ -17,6 +17,16 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
+      headers: {
+        'Content-Security-Policy':
+          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://aistudio.google.com https://makersuite.google.com;",
+      },
+    },
+    preview: {
+      headers: {
+        'Content-Security-Policy':
+          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://aistudio.google.com https://makersuite.google.com;",
+      },
     },
   };
 });
