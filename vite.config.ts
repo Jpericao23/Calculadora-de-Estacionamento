@@ -13,19 +13,19 @@ export default defineConfig(() => {
     },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
+      // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
       headers: {
         'Content-Security-Policy':
-          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://aistudio.google.com https://makersuite.google.com;",
+          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://gilded-cobbler-4503c7.netlify.app https://ais-dev-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://ais-pre-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://aistudio.google.com https://makersuite.google.com;",
       },
     },
     preview: {
       headers: {
         'Content-Security-Policy':
-          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://aistudio.google.com https://makersuite.google.com;",
+          "frame-ancestors 'self' https://orbita.jfcp.netlify.app https://gilded-cobbler-4503c7.netlify.app https://ais-dev-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://ais-pre-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://aistudio.google.com https://makersuite.google.com;",
       },
     },
   };
