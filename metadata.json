@@ -1,0 +1,8 @@
+{
+  "name": "Calculo de Estacionamento",
+  "description": "Calculadora simples e intuitiva de tempo e valor de estacionamento com tarifários flexíveis e suporte PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
