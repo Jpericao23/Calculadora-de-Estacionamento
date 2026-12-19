@@ -1,2 +1,2 @@
 /*
-  Content-Security-Policy: frame-ancestors 'self' https://orbita-jfcp.netlify.app https://gilded-cobbler-4503c7.netlify.app https://ais-dev-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://ais-pre-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://aistudio.google.com https://makersuite.google.com;
+  Content-Security-Policy: frame-ancestors 'self' https://orbita-v1.ai.studio https://orbita-jfcp-v2.ai.studio https://orbita-jfcp.netlify.app https://gilded-cobbler-4503c7.netlify.app https://ais-dev-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://ais-pre-h7ftriyj25fiedjqqtyikz-374628238275.europe-west2.run.app https://aistudio.google.com https://makersuite.google.com;
